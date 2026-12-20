@@ -1,5 +1,7 @@
 # PbDH_Sheet
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 ## 项目文档
 
 - [玩家车卡器教程与技巧](docs/player-guide.md)
